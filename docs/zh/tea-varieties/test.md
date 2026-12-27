@@ -41,7 +41,7 @@ image: ""
 
 钱塘、越州的茶同样是合规的龙井茶，品种和工艺相通，品质并不天然低人一等，价差更多来自产区稀缺性与品牌溢价。所以，包装上写“龙井茶”而没写“西湖”，不必立刻判定为假货；但写“西湖龙井”却产自绍兴，那就是标注不实。
 
-::::map[龙井茶三大原产地域产区分布]{scope="adm3:CHN:zhejiang-province" version="2026.1" palette="tea" period="2001年划定" caption="依据原质检总局 2001 年第 28 号公告，龙井茶划分为西湖、钱塘、越州三大产区。:ref[ref-gi2001]" source="原国家质检总局 2001 年第 28 号公告"}
+::::map[龙井茶三大原产地域产区分布]{scope="adm3:CHN:zhejiang-province" version="2026.1" palette="tea" period="2001年划定"}
 ::region[西湖区]{group="西湖产区" desc="西湖龙井法定产区，面积约 168 平方公里，茶园约 900 公顷。" article="tea-varieties/test#两个名字"}
 ::region[萧山区]{group="钱塘产区" desc="属钱塘龙井产区。"}
 ::region[余杭区]{group="钱塘产区" desc="属钱塘龙井产区。"}
@@ -56,6 +56,8 @@ image: ""
 ::region[嵊州市]{group="越州产区" desc="属越州龙井产区。"}
 ::region[新昌县]{group="越州产区" desc="属越州龙井产区。"}
 ::point[西湖龙井核心区]{lat="30.2286" lon="120.1072" group="西湖产区" priority="1" desc="狮、龙、云、虎、梅五字号所在核心产区。" article="tea-varieties/test#五个字号"}
+::caption[依据原质检总局 2001 年第 28 号公告，龙井茶划分为西湖、钱塘、越州三大产区。:ref[ref-gi2001]]
+::source[原国家质检总局 2001 年第 28 号公告]
 ::::
 
 
@@ -100,13 +102,15 @@ image: ""
 
 对买茶的人，字号的实际价值是**缩小选择范围**：偏好香气高扬的看狮、梅，偏好汤感柔和的看云，喜欢劲足的看虎。但字号替代不了等级与年份判断——同一字号里，明前头采与谷雨后采摘的差别，比字号之间的差别大得多。
 
-::::map[西湖龙井「狮、龙、云、虎、梅」五字号分布]{scope="adm3:CHN:zhejiang-province" bounds="120.055,30.180,120.155,30.250" version="2026.1" palette="tea" period="清末至今" caption="传统四字号“狮、龙、云、虎”与后来增立的“梅”字号合称五字号，集中分布于西湖群山白砂土茶园。:ref[ref-tiaoli]" source="《杭州市西湖龙井茶保护管理条例》及公开地理坐标"}
-::overlay[西湖龙井核心产区示意范围]{id="gi-xihu-longjing-core" group="一级核心区" desc="西湖风景名胜区及周边核心白砂土茶园范围（示意）。"}
+::::map[西湖龙井「狮、龙、云、虎、梅」五字号分布]{scope="adm3:CHN:zhejiang-province" bounds="120.045,30.170,120.165,30.268" version="2026.1" palette="tea" period="清末至今"}
+::overlay[gi-xihu-longjing-core]{label="西湖龙井核心产区示意范围" group="一级核心区" desc="西湖风景名胜区及周边核心白砂土茶园范围（示意）。"}
 ::point[狮（狮峰山）]{lat="30.2286" lon="120.1072" group="核心五字号" priority="1" desc="狮子峰、胡公庙、龙井村一带，香气高锐，滋味醇厚。"}
 ::point[龙（翁家山）]{lat="30.2198" lon="120.1145" group="核心五字号" priority="1" desc="翁家山、杨梅岭一带，香清味鲜，较为均衡。"}
 ::point[云（云栖）]{lat="30.1932" lon="120.0885" group="核心五字号" priority="2" desc="云栖、五云山一带，香气细，汤感柔。"}
 ::point[虎（虎跑）]{lat="30.2078" lon="120.1235" group="核心五字号" priority="2" desc="虎跑、四眼井一带，味浓，收敛性强。"}
 ::point[梅（梅家坞）]{lat="30.2060" lon="120.0830" group="核心五字号" priority="2" desc="梅家坞一带，产量大，香高味爽。"}
+::caption[传统四字号“狮、龙、云、虎”与后来增立的“梅”字号合称五字号，集中分布于西湖群山白砂土茶园。:ref[ref-tiaoli]]
+::source[《杭州市西湖龙井茶保护管理条例》及公开地理坐标]
 ::::
 
 
