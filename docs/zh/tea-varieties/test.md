@@ -41,7 +41,7 @@ image: ""
 
 钱塘、越州的茶同样是合规的龙井茶，品种和工艺相通，品质并不天然低人一等，价差更多来自产区稀缺性与品牌溢价。所以，包装上写“龙井茶”而没写“西湖”，不必立刻判定为假货；但写“西湖龙井”却产自绍兴，那就是标注不实。
 
-::::map[龙井茶三大原产地域产区分布]{scope="adm3:CHN:zhejiang-province" version="2026.1" palette="tea" period="2001年划定"}
+::::map[龙井茶三大原产地域产区分布]{scope="adm3:CHN:zhejiang-province" version="2026.2" palette="tea" period="2001年划定"}
 ::region[西湖区]{group="西湖产区" desc="西湖龙井法定产区，面积约 168 平方公里，茶园约 900 公顷。" article="tea-varieties/test#两个名字"}
 ::region[萧山区]{group="钱塘产区" desc="属钱塘龙井产区。"}
 ::region[余杭区]{group="钱塘产区" desc="属钱塘龙井产区。"}
@@ -102,7 +102,7 @@ image: ""
 
 对买茶的人，字号的实际价值是**缩小选择范围**：偏好香气高扬的看狮、梅，偏好汤感柔和的看云，喜欢劲足的看虎。但字号替代不了等级与年份判断——同一字号里，明前头采与谷雨后采摘的差别，比字号之间的差别大得多。
 
-::::map[西湖龙井「狮、龙、云、虎、梅」五字号分布]{scope="adm3:CHN:zhejiang-province" bounds="120.045,30.170,120.165,30.268" version="2026.1" palette="tea" period="清末至今"}
+::::map[西湖龙井「狮、龙、云、虎、梅」五字号分布]{scope="adm3:CHN:zhejiang-province" bounds="120.045,30.170,120.165,30.268" version="2026.2" palette="tea" period="清末至今"}
 ::overlay[gi-xihu-longjing-core]{label="西湖龙井核心产区示意范围" group="一级核心区" desc="西湖风景名胜区及周边核心白砂土茶园范围（示意）。"}
 ::point[狮（狮峰山）]{lat="30.2286" lon="120.1072" group="核心五字号" priority="1" desc="狮子峰、胡公庙、龙井村一带，香气高锐，滋味醇厚。"}
 ::point[龙（翁家山）]{lat="30.2198" lon="120.1145" group="核心五字号" priority="1" desc="翁家山、杨梅岭一带，香清味鲜，较为均衡。"}
