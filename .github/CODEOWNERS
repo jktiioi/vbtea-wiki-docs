@@ -1,1 +1,8 @@
-* @jktiioi @vbtea
+# VBTea 公开文档审核人配置（CODEOWNERS）
+# 由 VBTea 知识库管理后台自动同步维护，名单内管理员均可审批合并外部 PR。
+
+* @jktiioi
+/docs/zh/ @jktiioi
+/docs/en/ @jktiioi
+/media/ @jktiioi
+/.github/ @jktiioi
