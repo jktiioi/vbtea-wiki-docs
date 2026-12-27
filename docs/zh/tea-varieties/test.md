@@ -44,7 +44,7 @@ usage_policy: "https://vbtea.com/content-usage/"
 
 钱塘、越州的茶同样是合规的龙井茶，品种和工艺相通，品质并不天然低人一等，价差更多来自产区稀缺性与品牌溢价。所以，包装上写“龙井茶”而没写“西湖”，不必立刻判定为假货；但写“西湖龙井”却产自绍兴，那就是标注不实。
 
-::::map[龙井茶三大原产地域产区分布]{scope="adm3:CHN:zhejiang-province" version="2026.3" palette="tea" period="2001年划定"}
+::::map[龙井茶三大产区示意]{scope="adm3:CHN:zhejiang-province" version="2026.3" palette="tea" period="2001年划定"}
 ::region[西湖区]{group="西湖产区" desc="西湖龙井法定产区，面积约 168 平方公里，茶园约 900 公顷。" article="tea-varieties/test#两个名字"}
 ::region[萧山区]{group="钱塘产区" desc="属钱塘龙井产区。"}
 ::region[余杭区]{group="钱塘产区" desc="属钱塘龙井产区。"}
@@ -59,7 +59,7 @@ usage_policy: "https://vbtea.com/content-usage/"
 ::region[嵊州市]{group="越州产区" desc="属越州龙井产区。"}
 ::region[新昌县]{group="越州产区" desc="属越州龙井产区。"}
 ::point[西湖龙井核心区]{lat="30.2286" lon="120.1072" group="西湖产区" priority="1" desc="狮、龙、云、虎、梅五字号所在核心产区。" article="tea-varieties/test#五个字号"}
-::caption[依据原质检总局 2001 年第 28 号公告，龙井茶划分为西湖、钱塘、越州三大产区。:ref[ref-gi2001]]
+::caption[依据原质检总局 2001 年第 28 号公告，龙井茶划分为西湖、钱塘、越州三大产区。图中标注用于辨认产区的大致位置。:ref[ref-gi2001]]
 ::source[原国家质检总局 2001 年第 28 号公告]
 ::::
 
@@ -105,7 +105,7 @@ usage_policy: "https://vbtea.com/content-usage/"
 
 对买茶的人，字号的实际价值是**缩小选择范围**：偏好香气高扬的看狮、梅，偏好汤感柔和的看云，喜欢劲足的看虎。但字号替代不了等级与年份判断——同一字号里，明前头采与谷雨后采摘的差别，比字号之间的差别大得多。
 
-::::map[西湖龙井「狮、龙、云、虎、梅」五字号分布]{scope="adm3:CHN:zhejiang-province" version="2026.3" palette="tea" period="清末至今"}
+::::map[西湖龙井五字号产地示意]{scope="adm3:CHN:zhejiang-province" version="2026.3" palette="tea" period="清末至今"}
 ::overlay[gi-xihu-longjing-core]{label="西湖龙井核心产区示意范围" group="一级核心区" desc="西湖风景名胜区及周边核心白砂土茶园范围（示意）。"}
 ::point[狮（狮峰山）]{lat="30.2286" lon="120.1072" group="核心五字号" priority="1" desc="狮子峰、胡公庙、龙井村一带，香气高锐，滋味醇厚。"}
 ::point[龙（翁家山）]{lat="30.2198" lon="120.1145" group="核心五字号" priority="1" desc="翁家山、杨梅岭一带，香清味鲜，较为均衡。"}
@@ -286,78 +286,6 @@ usage_policy: "https://vbtea.com/content-usage/"
 一杯西湖龙井的价值，说到底是几件很具体的事叠起来的：一片特定范围内的白砂土茶园、一个发芽不早但香气复杂的老品种、几天里必须采完的嫩芽、一双能把锅温与手势配合好的手，以及一张贴在包装上的标识。
 
 前面四件，决定它好不好喝；最后一件，决定你买到的是不是它。
-
-
-## 地图组件多国多尺度实测
-
-以下 4 张地图直接通过通用地图组件与标准 Markdown 指令生成，用于验证不同国家、不同地理尺度与不同类型的默认视觉质感、自动水系、自动焦点分层与性能表现。
-
-::::map[全球主要产茶国与名产区分布]{scope="world" version="2026.3" palette="tea" period="2024"}
-::region[中国]{code="CHN" group="核心产茶国" desc="世界茶叶起源地与最大产茶国，六大茶类齐全。"}
-::region[印度]{code="IND" group="核心产茶国" desc="阿萨姆、大吉岭与尼尔吉里为世界重要红茶产区。"}
-::region[肯尼亚]{code="KEN" group="核心产茶国" desc="东非高海拔红茶主产与出口国。"}
-::region[斯里兰卡]{code="LKA" group="核心产茶国" desc="锡兰红茶按海拔分为高、中、低地三大产区。"}
-::region[日本]{code="JPN" group="特色绿茶产国" desc="以蒸青绿茶、玉露与抹茶闻名。"}
-::region[越南]{code="VNM" group="重要产茶国" desc="东南亚重要绿茶与乌龙茶产区。"}
-::region[土耳其]{code="TUR" group="重要产茶国" desc="黑海沿岸里泽省为西亚核心红茶产区。"}
-::point[西湖龙井]{lat="30.2286" lon="120.1072" group="代表产区" priority="1" desc="中国杭州西湖群山白砂土核心产区。"}
-::point[大吉岭]{lat="27.0410" lon="88.2663" group="代表产区" priority="1" desc="喜马拉雅山南麓高海拔麝香葡萄韵红茶产区。"}
-::point[宇治]{lat="34.8843" lon="135.7997" group="代表产区" priority="1" desc="日本京都南部，抹茶与玉露发源地。"}
-::point[努瓦勒埃利耶]{lat="6.9497" lon="80.7891" group="代表产区" priority="1" desc="斯里兰卡高地锡兰红茶代表产区。"}
-::point[凯里乔]{lat="-0.3677" lon="35.2831" group="代表产区" priority="1" desc="肯尼亚东非大裂谷西缘高原红茶核心区。"}
-::caption[全球尺度默认采用 Natural Earth 1 投影，自动隐藏细碎河流并保留清晰大洲轮廓与产茶国层级。]
-::source[Natural Earth 1:110m（Public Domain）及 FAO 公开茶叶产区资料]
-::::
-
-
-::::map[武夷山正岩与桐木关产区分布]{scope="adm3:CHN:fujian-province" version="2026.3" palette="tea" period="2024"}
-::point[武夷山正岩产区]{lat="27.6485" lon="117.9535" group="岩茶核心区" priority="1" desc="丹霞地貌坑涧核心产区，大红袍、肉桂、水仙主产地。"}
-::point[桐木关]{lat="27.7478" lon="117.6821" group="红茶发源地" priority="1" desc="武夷山国家级自然保护区核心村落，正山小种与金骏眉发源地。"}
-::point[星村镇]{lat="27.6245" lon="117.9082" group="传统集散地" priority="2" desc="九曲溪下游传统岩茶加工与贸易重镇。"}
-::caption[作者仅标出 3 个地点、未手动配置视野或水系：系统自动聚焦武夷山—江西交界区域、铺设邻省陆地，并自动匹配叠绘真实九曲溪与崇阳溪水系。]
-::source[公开茶叶产区坐标]
-::::
-
-::::map[日本主要绿茶产区分布]{scope="adm1:JPN" version="2026.3" palette="tea" period="2024"}
-::point[静冈]{lat="34.9756" lon="138.3828" group="核心产区" priority="1" desc="传统日本第一煎茶产区，气候温和、富士山麓排水良好。"}
-::point[鹿儿岛]{lat="31.5966" lon="130.5571" group="核心产区" priority="1" desc="南九州早生茶产区，近年来产量跃居日本前列。"}
-::point[京都宇治]{lat="34.8843" lon="135.7997" group="核心产区" priority="1" desc="宇治川沿岸雾气充足，以覆下栽培玉露与碾茶（抹茶）著称。"}
-::point[三重伊势]{lat="34.4875" lon="136.7094" group="特色产区" priority="2" desc="以冠茶（かぶせ茶）闻名，产量居日本第三。"}
-::point[福冈八女]{lat="33.2116" lon="130.5578" group="特色产区" priority="2" desc="九州传统高级玉露核心产区。"}
-::caption[海外国家尺度自动提亮标点所在的焦点都道府县、柔化周边背景，并按尺度自动叠绘主要水系与琵琶湖。]
-::source[Natural Earth 1:10m（Public Domain）及日本农林水产省公开产区资料]
-::::
-
-::::map[中国主要产茶省干毛茶年产量分布（示意）]{scope="china" version="2026.3" palette="tea" unit="万吨" period="2024" breaks="5,15,30,45"}
-::region[福建]{code="福建省" value="52.1" desc="乌龙茶、白茶、红茶与绿茶兼备，总产量居全国首位。"}
-::region[云南]{code="云南省" value="51.2" desc="普洱茶与滇红核心产区，大叶种茶园面积广阔。"}
-::region[湖北]{code="湖北省" value="44.3" desc="鄂西与鄂南名优绿茶及青砖茶主产省。"}
-::region[四川]{code="四川省" value="42.6" desc="川西与川南早春名优绿茶及边销茶产区。"}
-::region[贵州]{code="贵州省" value="32.4" desc="高海拔低纬度生态绿茶主产区。"}
-::region[湖南]{code="湖南省" value="28.1" desc="安化黑茶、君山银针及潇湘绿茶主产区。"}
-::region[浙江]{code="浙江省" value="20.4" desc="西湖龙井、安吉白茶等高附加值名优绿茶强省。"}
-::region[安徽]{code="安徽省" value="17.2" desc="黄山毛峰、祁门红茶、六安瓜片、太平猴魁核心省。"}
-::region[广东]{code="广东省" value="16.8" desc="凤凰单丛与英德红茶主产省。"}
-::region[陕西]{code="陕西省" value="13.5" desc="秦巴山区富硒绿茶与泾阳茯茶产区。"}
-::region[台湾]{code="台湾省" status="nodata" desc="统计口径与内地年报不同，此处标注为无同口径统计数据，并非不产茶。"}
-::caption[严格区分无统计数据（斜纹）、零值非产区（浅纸底）与 5 级正值色阶；自动叠绘中国主要干流湖泊并保留官方南海诸岛插图与审图号。]
-::source[中国茶叶流通协会公开年报（示意量级）]
-::::
-
-::::map[中国茶叶历史传播路线]{scope="world-50m" bounds="-10,-38,145,62" version="2026.3" palette="tea" period="唐代至19世纪"}
-::route[西南茶马古道]{points="22.78,100.97;25.60,100.27;29.65,91.13" direction="forward" style="solid" group="陆路传播" desc="普洱 → 大理 → 拉萨，跨越横断山脉的高原马帮茶路。"}
-::route[中俄万里茶道]{points="27.75,117.68;30.59,114.31;40.84,111.75;50.35,106.45;55.75,37.62" direction="forward" style="solid" group="陆路传播" desc="武夷山 → 汉口 → 归化城 → 恰克图 → 莫斯科，17–19世纪欧亚陆上茶贸易大动脉。"}
-::route[东传日本线]{points="29.87,121.55;33.59,130.40;34.88,135.80" direction="forward" style="dashed" group="东亚海路" desc="明州（宁波）→ 博多 → 京都宇治，唐宋时期茶种与制茶法传入日本。"}
-::route[海上茶叶之路]{points="23.13,113.26;2.20,102.25;-34.36,18.47;51.51,-0.13" direction="forward" style="dashed" group="远洋海路" desc="广州 → 马六甲 → 好望角 → 伦敦，17–19世纪帆船远洋贸易航线。"}
-::point[武夷山]{lat="27.75" lon="117.68" group="关键节点" priority="1" desc="万里茶道南端起点与正山小种发源地。"}
-::point[普洱]{lat="22.78" lon="100.97" group="关键节点" priority="1" desc="西南茶马古道重要集散中心。"}
-::point[广州]{lat="23.13" lon="113.26" group="关键节点" priority="1" desc="清代十三行远洋茶叶出口核心口岸。"}
-::point[宇治]{lat="34.88" lon="135.80" group="关键节点" priority="1" desc="日本绿茶与抹茶文化重镇。"}
-::point[伦敦]{lat="51.51" lon="-0.13" group="关键节点" priority="1" desc="欧洲近代红茶消费与下午茶文化中心。"}
-::point[莫斯科]{lat="55.75" lon="37.62" group="关键节点" priority="1" desc="万里茶道欧洲重要终点市场。"}
-::caption[按大圆弧线平滑插值绘制历史陆路（实线）与海路（虚线）传播路径，节点文字自动 8 方向避让与按需引出微引导线。]
-::source[茶史文献与 Natural Earth 1:50m 公开底图]
-::::
 
 ::::references
 :::ref[ref-chajing]

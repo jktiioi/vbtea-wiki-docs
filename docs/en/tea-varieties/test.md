@@ -1,6 +1,6 @@
 ---
-title: "test"
-description: "English documentation is being prepared."
+title: "West Lake Longjing"
+description: "English translation unavailable."
 seoTitle: ""
 image: ""
 source: "https://vbtea.com/wiki/tea-varieties/test/"
@@ -8,8 +8,8 @@ publisher: "VB TEA"
 usage_policy: "https://vbtea.com/content-usage/"
 ---
 
-:::note[English content is being prepared]
-The technical content has not yet been translated or reviewed.
-:::
+<!-- English placeholder -->
 
-[Open the Chinese page](/wiki/zh/tea-varieties/test/)
+:::note[English translation unavailable]
+[Read the Chinese version](/wiki/zh/tea-varieties/test/)
+:::
