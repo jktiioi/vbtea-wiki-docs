@@ -41,7 +41,7 @@ image: ""
 
 钱塘、越州的茶同样是合规的龙井茶，品种和工艺相通，品质并不天然低人一等，价差更多来自产区稀缺性与品牌溢价。所以，包装上写“龙井茶”而没写“西湖”，不必立刻判定为假货；但写“西湖龙井”却产自绍兴，那就是标注不实。
 
-::::map[龙井茶三大原产地域产区分布]{scope="adm3:CHN:zhejiang-province" version="2026.2" palette="tea" period="2001年划定"}
+::::map[龙井茶三大原产地域产区分布]{scope="adm3:CHN:zhejiang-province" version="2026.3" palette="tea" period="2001年划定"}
 ::region[西湖区]{group="西湖产区" desc="西湖龙井法定产区，面积约 168 平方公里，茶园约 900 公顷。" article="tea-varieties/test#两个名字"}
 ::region[萧山区]{group="钱塘产区" desc="属钱塘龙井产区。"}
 ::region[余杭区]{group="钱塘产区" desc="属钱塘龙井产区。"}
@@ -102,7 +102,7 @@ image: ""
 
 对买茶的人，字号的实际价值是**缩小选择范围**：偏好香气高扬的看狮、梅，偏好汤感柔和的看云，喜欢劲足的看虎。但字号替代不了等级与年份判断——同一字号里，明前头采与谷雨后采摘的差别，比字号之间的差别大得多。
 
-::::map[西湖龙井「狮、龙、云、虎、梅」五字号分布]{scope="adm3:CHN:zhejiang-province" bounds="120.045,30.170,120.165,30.268" version="2026.2" palette="tea" period="清末至今"}
+::::map[西湖龙井「狮、龙、云、虎、梅」五字号分布]{scope="adm3:CHN:zhejiang-province" version="2026.3" palette="tea" period="清末至今"}
 ::overlay[gi-xihu-longjing-core]{label="西湖龙井核心产区示意范围" group="一级核心区" desc="西湖风景名胜区及周边核心白砂土茶园范围（示意）。"}
 ::point[狮（狮峰山）]{lat="30.2286" lon="120.1072" group="核心五字号" priority="1" desc="狮子峰、胡公庙、龙井村一带，香气高锐，滋味醇厚。"}
 ::point[龙（翁家山）]{lat="30.2198" lon="120.1145" group="核心五字号" priority="1" desc="翁家山、杨梅岭一带，香清味鲜，较为均衡。"}
@@ -289,7 +289,7 @@ image: ""
 
 以下 4 张地图直接通过通用地图组件与标准 Markdown 指令生成，用于验证不同国家、不同地理尺度与不同类型的默认视觉质感、自动水系、自动焦点分层与性能表现。
 
-::::map[全球主要产茶国与名产区分布]{scope="world" version="2026.2" palette="tea" period="2024"}
+::::map[全球主要产茶国与名产区分布]{scope="world" version="2026.3" palette="tea" period="2024"}
 ::region[中国]{code="CHN" group="核心产茶国" desc="世界茶叶起源地与最大产茶国，六大茶类齐全。"}
 ::region[印度]{code="IND" group="核心产茶国" desc="阿萨姆、大吉岭与尼尔吉里为世界重要红茶产区。"}
 ::region[肯尼亚]{code="KEN" group="核心产茶国" desc="东非高海拔红茶主产与出口国。"}
@@ -306,7 +306,16 @@ image: ""
 ::source[Natural Earth 1:110m（Public Domain）及 FAO 公开茶叶产区资料]
 ::::
 
-::::map[日本主要绿茶产区分布]{scope="adm1:JPN" version="2026.2" palette="tea" period="2024"}
+
+::::map[武夷山正岩与桐木关产区分布]{scope="adm3:CHN:fujian-province" version="2026.3" palette="tea" period="2024"}
+::point[武夷山正岩产区]{lat="27.6485" lon="117.9535" group="岩茶核心区" priority="1" desc="丹霞地貌坑涧核心产区，大红袍、肉桂、水仙主产地。"}
+::point[桐木关]{lat="27.7478" lon="117.6821" group="红茶发源地" priority="1" desc="武夷山国家级自然保护区核心村落，正山小种与金骏眉发源地。"}
+::point[星村镇]{lat="27.6245" lon="117.9082" group="传统集散地" priority="2" desc="九曲溪下游传统岩茶加工与贸易重镇。"}
+::caption[作者仅标出 3 个地点、未手动配置视野或水系：系统自动聚焦武夷山—江西交界区域、铺设邻省陆地，并自动匹配叠绘真实九曲溪与崇阳溪水系。]
+::source[公开茶叶产区坐标]
+::::
+
+::::map[日本主要绿茶产区分布]{scope="adm1:JPN" version="2026.3" palette="tea" period="2024"}
 ::point[静冈]{lat="34.9756" lon="138.3828" group="核心产区" priority="1" desc="传统日本第一煎茶产区，气候温和、富士山麓排水良好。"}
 ::point[鹿儿岛]{lat="31.5966" lon="130.5571" group="核心产区" priority="1" desc="南九州早生茶产区，近年来产量跃居日本前列。"}
 ::point[京都宇治]{lat="34.8843" lon="135.7997" group="核心产区" priority="1" desc="宇治川沿岸雾气充足，以覆下栽培玉露与碾茶（抹茶）著称。"}
@@ -316,7 +325,7 @@ image: ""
 ::source[Natural Earth 1:10m（Public Domain）及日本农林水产省公开产区资料]
 ::::
 
-::::map[中国主要产茶省干毛茶年产量分布（示意）]{scope="china" version="2026.2" palette="tea" unit="万吨" period="2024" breaks="5,15,30,45"}
+::::map[中国主要产茶省干毛茶年产量分布（示意）]{scope="china" version="2026.3" palette="tea" unit="万吨" period="2024" breaks="5,15,30,45"}
 ::region[福建]{code="福建省" value="52.1" desc="乌龙茶、白茶、红茶与绿茶兼备，总产量居全国首位。"}
 ::region[云南]{code="云南省" value="51.2" desc="普洱茶与滇红核心产区，大叶种茶园面积广阔。"}
 ::region[湖北]{code="湖北省" value="44.3" desc="鄂西与鄂南名优绿茶及青砖茶主产省。"}
@@ -332,7 +341,7 @@ image: ""
 ::source[中国茶叶流通协会公开年报（示意量级）]
 ::::
 
-::::map[中国茶叶历史传播路线]{scope="world-50m" bounds="-10,-38,145,62" version="2026.2" palette="tea" period="唐代至19世纪"}
+::::map[中国茶叶历史传播路线]{scope="world-50m" bounds="-10,-38,145,62" version="2026.3" palette="tea" period="唐代至19世纪"}
 ::route[西南茶马古道]{points="22.78,100.97;25.60,100.27;29.65,91.13" direction="forward" style="solid" group="陆路传播" desc="普洱 → 大理 → 拉萨，跨越横断山脉的高原马帮茶路。"}
 ::route[中俄万里茶道]{points="27.75,117.68;30.59,114.31;40.84,111.75;50.35,106.45;55.75,37.62" direction="forward" style="solid" group="陆路传播" desc="武夷山 → 汉口 → 归化城 → 恰克图 → 莫斯科，17–19世纪欧亚陆上茶贸易大动脉。"}
 ::route[东传日本线]{points="29.87,121.55;33.59,130.40;34.88,135.80" direction="forward" style="dashed" group="东亚海路" desc="明州（宁波）→ 博多 → 京都宇治，唐宋时期茶种与制茶法传入日本。"}
