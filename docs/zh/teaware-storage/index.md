@@ -1,6 +1,9 @@
 ---
 title: 茶器与存茶
 description: 瓷器、紫砂与玻璃茶器的适茶搭配，以及防潮避光防串味的科学存茶原则。
+source: "https://vbtea.com/wiki/zh/teaware-storage/"
+publisher: "VB TEA"
+usage_policy: "https://vbtea.com/content-usage"
 ---
 
 合适的茶器能够放大茶叶的香气或醇厚优势，而科学的储存环境则决定茶叶能否长久保持鲜活风味或实现良性转化。

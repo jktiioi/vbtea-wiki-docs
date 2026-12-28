@@ -1,6 +1,9 @@
 ---
 title: Processing & Craft
 description: How plucking, withering, bruising, kill-green, rolling, oxidation, and roasting transform fresh leaves into finished tea.
+source: "https://vbtea.com/wiki/processing-craft/"
+publisher: "VB TEA"
+usage_policy: "https://vbtea.com/content-usage"
 ---
 
 Every major tea style is defined by how leaf moisture and polyphenol oxidase activity are guided from harvest to final drying.

@@ -1,6 +1,9 @@
 ---
 title: Water Temperature & Ratio Guide
 description: Reference tea-to-water ratios, temperature conversion formulas, and steeping times for Gongfu and Western brewing.
+source: "https://vbtea.com/wiki/brewing-guide/water-temperature-and-ratio/"
+publisher: "VB TEA"
+usage_policy: "https://vbtea.com/content-usage"
 ---
 
 Dialing in tea strength starts with a repeatable leaf-to-water ratio and a temperature matched to leaf tenderness and roast level.

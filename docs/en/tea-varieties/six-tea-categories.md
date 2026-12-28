@@ -1,6 +1,9 @@
 ---
 title: Six Major Tea Categories
 description: Compare green, white, yellow, oolong, black, and dark teas by oxidation level, craft, and flavor profile.
+source: "https://vbtea.com/wiki/tea-varieties/six-tea-categories/"
+publisher: "VB TEA"
+usage_policy: "https://vbtea.com/content-usage"
 ---
 
 Chinese tea classification groups all *Camellia sinensis* teas into six primary categories based on processing technique and degree of oxidation.
