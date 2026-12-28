@@ -3,7 +3,7 @@ title: Tea Varieties
 description: Overview of the six major tea categories, representative cultivars, and flavor profiles.
 source: "https://vbtea.com/wiki/tea-varieties/"
 publisher: "VB TEA"
-usage_policy: "https://vbtea.com/content-usage"
+usage_policy: "https://vbtea.com/content-usage/"
 ---
 
 All true tea comes from the same plant species, *Camellia sinensis*. Differences in oxidation level, kill-green methods, rolling, and roasting divide tea into six core categories.

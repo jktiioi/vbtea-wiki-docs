@@ -5,7 +5,7 @@ seoTitle: "西湖龙井选购与冲泡完整指南"
 image: ""
 source: "https://vbtea.com/wiki/zh/tea-varieties/test/"
 publisher: "VB TEA"
-usage_policy: "https://vbtea.com/content-usage"
+usage_policy: "https://vbtea.com/content-usage/"
 ---
 
 同样都叫“西湖龙井”，一斤可以从几百元卖到上万元。多数人第一次遇到这个价差，心里都会犯嘀咕：是我不会买，还是这名字本来就很虚？

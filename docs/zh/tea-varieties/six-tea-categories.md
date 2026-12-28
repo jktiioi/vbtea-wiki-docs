@@ -3,7 +3,7 @@ title: 六大茶类总览
 description: 从发酵程度、核心制茶工序与代表茶品对比绿茶、白茶、黄茶、乌龙茶、红茶与黑茶。
 source: "https://vbtea.com/wiki/zh/tea-varieties/six-tea-categories/"
 publisher: "VB TEA"
-usage_policy: "https://vbtea.com/content-usage"
+usage_policy: "https://vbtea.com/content-usage/"
 ---
 
 中国茶学按核心工艺与氧化程度，将所有基本茶分为六大茶类。

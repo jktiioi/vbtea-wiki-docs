@@ -3,7 +3,7 @@ title: 水温与茶水比指南
 description: 工夫盖碗泡、日常杯泡与冷泡的水温、茶水比公式及出汤时间参考。
 source: "https://vbtea.com/wiki/zh/brewing-guide/water-temperature-and-ratio/"
 publisher: "VB TEA"
-usage_policy: "https://vbtea.com/content-usage"
+usage_policy: "https://vbtea.com/content-usage/"
 ---
 
 掌握可复现的茶水比例与适茶水温，是把控香气扬度、甜润度与苦涩平衡的基础。

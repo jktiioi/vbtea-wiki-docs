@@ -3,7 +3,7 @@ title: 品鉴与选茶
 description: 掌握感官审评五大维度、干茶与叶底辨识、品饮术语及选茶要点。
 source: "https://vbtea.com/wiki/zh/tasting-selection/"
 publisher: "VB TEA"
-usage_policy: "https://vbtea.com/content-usage"
+usage_policy: "https://vbtea.com/content-usage/"
 ---
 
 专业茶叶感官审评依次从五个维度综合评判：**干茶外形**、**汤色**、**香气**、**滋味**与**叶底**。

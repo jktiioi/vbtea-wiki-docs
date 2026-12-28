@@ -15,9 +15,9 @@
 
 所有外部修改均需经 VB TEA 管理员核对差异并批准合并后，才会同步上线到 `https://vbtea.com/wiki/`。详见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
-## 内容使用与授权说明
+## 贡献授权与内容使用
 
-- 贡献者署名、版权归属与授权条款：[贡献与授权](https://vbtea.com/zh/content-usage#contribution)（[English](https://vbtea.com/content-usage#contribution)）
-- 访问者、引用与自动化系统使用规则：[内容使用与访问规则](https://vbtea.com/zh/content-usage#usage)（[English](https://vbtea.com/content-usage#usage)）
+- 知识库贡献者署名、版权归属与授权说明：[贡献与授权](https://vbtea.com/wiki/zh/contribution/)（[Contributions & Licensing](https://vbtea.com/wiki/contribution/)）
+- 全站公开内容的引用与访问规则：[内容使用政策](https://vbtea.com/zh/content-usage/)（[Content Use Policy](https://vbtea.com/content-usage/)）
 
 文档头部自动维护的 `source`、`publisher`、`usage_policy` 仅用于标注来源页面地址、发布方与内容使用政策，不改变原作者或第三方的既有版权归属。

@@ -3,7 +3,7 @@ title: 制茶工艺
 description: 从采青、萎凋、做青、杀青、揉捻、发酵到烘焙的核心工序与原理。
 source: "https://vbtea.com/wiki/zh/processing-craft/"
 publisher: "VB TEA"
-usage_policy: "https://vbtea.com/content-usage"
+usage_policy: "https://vbtea.com/content-usage/"
 ---
 
 制茶的本质是通过温度、湿度、时间与机械力，精准控制鲜叶水分走失与茶多酚的酶促/非酶促转化。

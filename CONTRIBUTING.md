@@ -8,15 +8,16 @@ Thank you for helping improve **VB TEA Wiki** (`https://vbtea.com/wiki/`)!
 2. **Propose a new page**: Click **New page** on the Wiki homepage or sidebar to draft a new tea guide.
 3. **Report an issue**: Click **Report issue** on any page (no GitHub login required) or open an issue directly in this repository.
 
-## Contribution & Licensing
+## Contributions & Licensing
 
-By submitting a contribution or pull request to this repository, you agree to the [VB TEA Contribution & Licensing Notice](https://vbtea.com/content-usage#contribution) ([中文说明](https://vbtea.com/zh/content-usage#contribution)):
+Submissions and pull requests to this repository are governed by the VB TEA Wiki [Contributions & Licensing](https://vbtea.com/wiki/contribution/) notice ([中文说明](https://vbtea.com/wiki/zh/contribution/)):
 
-- You retain copyright over your original contributions and remain free to use and share your own work elsewhere.
-- You grant **VB TEA**, within the scope of rights you are authorized to license, a royalty-free, non-exclusive, perpetual license to publish, store, edit, translate, and distribute your contribution within the knowledge base.
-- When referencing third-party articles, studies, images, or other materials, please ensure you have the right to use them and credit the original source.
+- The knowledge base preserves each contributor's attribution and contribution history.
+- You retain the copyright to your original contributions, and you remain free to use and share your own original work elsewhere.
+- By submitting content, you grant **VB TEA**—to the extent you hold the rights to do so—a royalty-free, non-exclusive, perpetual license to publish, store, edit, translate, and distribute your contribution, and to allow other contributors to expand and improve it within the knowledge base.
+- When sharing or citing articles, studies, images, or other materials created by others, please make sure you have the right to use them, credit the source, and respect their copyright and licensing terms.
 
-For visitor, citation, and automated access rules, see the [Content Usage & Access Rules](https://vbtea.com/content-usage#usage).
+For site-wide reading, citation, and automated access rules, see the [Content Use Policy](https://vbtea.com/content-usage/) ([中文版](https://vbtea.com/zh/content-usage/)).
 
 ## Guidelines
 

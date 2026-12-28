@@ -3,7 +3,7 @@ title: 产区与风土
 description: 解析中国四大茶区地理气候、山场海拔、土壤矿质与地方适制品种。
 source: "https://vbtea.com/wiki/zh/origins-terroir/"
 publisher: "VB TEA"
-usage_policy: "https://vbtea.com/content-usage"
+usage_policy: "https://vbtea.com/content-usage/"
 ---
 
 「山场」与「风土」决定鲜叶内含物质的丰厚度与香气骨架，关键影响因素包括纬度、海拔、昼夜温差、云雾漫射光及土壤酸碱度与透气性。
